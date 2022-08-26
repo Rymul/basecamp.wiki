@@ -21,7 +21,7 @@
 * `has_one` hosted_campground
 
 
-## `**campgrounds**`
+## **`campgrounds`**
 
 | **column name** | **data type** | **description **               |
 |-----------------|---------------|--------------------------------|
@@ -66,7 +66,7 @@
 * `checkin_time` and `checkout_time` are times of day users can check in/out ("after 2pm", "before 11am")
 
 
-## `**bookings**`
+## **`bookings`**
 
 | **column name** | **data type** | **description **               |
 |-----------------|---------------|--------------------------------|
@@ -88,7 +88,7 @@
 * `belongs_to` user
 
 
-## `**reviews**`
+## **`reviews`**
 
 | **column name** | **data type** | **description**                |
 |-----------------|---------------|--------------------------------|
