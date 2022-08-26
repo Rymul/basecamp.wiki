@@ -2,15 +2,15 @@
 
 Basecamp, a Hipcamp clone, is an online application that allows users to search for campsites, RV parks, cabins, treehouses, and camping experiences in different locations. Users can host, reserve, and leave reviews for campsites.
 
-##1. Hosing on Heroku (09/02/2022)
+## 1. Hosing on Heroku (09/02/2022)
 
-##2. New account creation, login, and guest/demo login (09/03/2022 2 Days)
+## 2. New account creation, login, and guest/demo login (09/03/2022 2 Days)
 * Users can sign up, sign in, and log out
 * Users can use a demo login to try the site
 * Users will have a currentUser show page that displays their bookings while allowing them to create, edit, and delete bookings
 * Users can't use certain feature without loggin in (bookings/reviews)
 
-##3. Campgrounds (09/05/2022 3 Days)
+#3. Campgrounds (09/05/2022 3 Days)
 * Users can search for and reserve campgrounds
 * Campgrounds will show information such a description, list of amenities, price, availability, etc.
 
