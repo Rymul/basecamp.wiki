@@ -1,5 +1,7 @@
 # Basecamp Sample State
 
+```js
+
 {
 	entities: {
 		campgrounds: {
@@ -77,3 +79,5 @@
 		},
 	session: { currentUserId: 31 }
 }
+
+```
