@@ -69,14 +69,14 @@
 		}
 	},
 	ui: {
-			loading: false,
-			modal: true,
-			reviewSorting: ["recent", "best"]
+	        loading: false,
+		modal: true,
+		reviewSorting: ["recent", "best"]
 		},
 	errors: {
-			signup: ["Please enter a valid email"],
-			login: ["Incorrect email/password"],
-			checkInDate: ["Checkin date is unavailable"]
+		signup: ["Please enter a valid email"],
+		login: ["Incorrect email/password"],
+		checkInDate: ["Checkin date is unavailable"]
 		},
 	session: { currentUserId: 31 }
 }
