@@ -9,8 +9,8 @@
 				id: 1,
 				hostId: 1,
 				name: "Bridgeport Reservoir Campground",
-                                description: "Bridgeport Reservoir is a lake at the lower end of Bridgeport Valley in Mono County, 
-                                             California.",
+                                description: "Bridgeport Reservoir is a lake at the lower end of 
+                                             Bridgeport Valley in Mono County, California.",
 				location: "Yosemite",
 				price: 45,
 				latitude: 38.2891,
@@ -53,7 +53,8 @@
 				authorId: 10,
 				campgroundId: 2,
 				recommended: true,
-				body: "Great place to stay. So many great activities all around. Quiet and nicely kept.",
+				body: "Great place to stay. So many great activities all around. Quiet 
+                                      and nicely kept.",
 				createdAt: 09/15/2022
 			}
 		},
