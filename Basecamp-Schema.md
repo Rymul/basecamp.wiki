@@ -72,7 +72,7 @@
 |-----------------|---------------|--------------------------------|
 | `id`            | bigint        | not null primary key           |
 | `campground_id` | bigint        | not null, indexed, foreign key |
-| `user_id`       | bigint        | not null, indexed, foreign key |
+| `author_id`     | bigint        | not null, indexed, foreign key |
 | `num_guests`    | integer       | not null                       |
 | `price`         | float         | not null                       |
 | `checkin_date`  | datetime      | not null                       |
