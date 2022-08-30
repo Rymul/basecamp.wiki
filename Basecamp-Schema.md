@@ -72,7 +72,7 @@
 |-----------------|---------------|--------------------------------|
 | `id`            | bigint        | not null primary key           |
 | `campground_id` | bigint        | not null, indexed, foreign key |
-| `author_id`     | bigint        | not null, indexed, foreign key |
+| `user_id`       | bigint        | not null, indexed, foreign key |
 | `num_guests`    | integer       | not null                       |
 | `price`         | float         | not null                       |
 | `checkin_date`  | datetime      | not null                       |
@@ -93,14 +93,14 @@
 | **column name** | **data type** | **description**                |
 |-----------------|---------------|--------------------------------|
 | `id`            | bigint        | not null, primary key          |
-| `user_id`       | bigint        | not null, indexed, foreign key |
+| `author_id`     | bigint        | not null, indexed, foreign key |
 | `campground_id` | bigint        | not null, indexed, foreign key |
 | `body`          | text          | not null                       |
 | `recommended`   | boolean       | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* `user_id` references users
+* `author_id` references users
 * `campground_id` references campgrounds
 * indexed on `user_id`
 * indexed on `campground_id`
