@@ -15,7 +15,6 @@
 ### campgrounds
 * `GET /api/campgrounds` - campground index
 * `GET /api/campground/:id` - campground show page - contains review index
-* `POST /api/campground/:id/review` - create review
 
 ### bookings
 * `GET /api/bookings` - booking index
@@ -23,4 +22,5 @@
 * `PATCH /api/bookings/:id` - edit a booking
 * `DELETE /api/bookings/:id` - delete a booking
 
-
+### review
+* `POST /api/review` - create review for a campground (campgroundId passed through params)
