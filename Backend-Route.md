@@ -14,7 +14,7 @@
 
 ### campgrounds
 * `GET /api/campgrounds` - campground index
-* `GET /api/campground/:id - campground show page - contains review form and index
+* `GET /api/campground/:id` - campground show page - contains review form and index
 
 ### bookings
 * `GET /api/bookings` - booking index
