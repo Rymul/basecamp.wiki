@@ -23,4 +23,4 @@
 * `DELETE /api/bookings/:id` - delete a booking
 
 ### review
-* `POST /api/review` - create review for a campground (campgroundId passed through params)
+* `POST /api/review` - create review for a campground (campground_id passed through params)
