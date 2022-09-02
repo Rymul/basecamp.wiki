@@ -21,16 +21,39 @@
 * `has_one` hosted_campground
 
 
-## **`campgrounds`**
+**`campgrounds`**
+| **column name** | **data type** | **description**           |
+|-----------------|---------------|---------------------------|
+| `id`            | bigint        | not null, primary key     |
+| `name`          | bigint        | not null, indexed, unique |
+| `location`      | string        | not null                  |
+| `state`         | string        | not null                  |
+| `description`   | text          | not null                  |
+| `num_sites`     | integer       | not null                  |
+| `num_cabin`     | integer       | not null                  |
+| `num_rv`        | integer       | not null                  |
+| `num_tent`      | integer       | not null                  |
+| `activities`    | array         | not null                  |
+| `natural_feat`  | array         | not null                  |
+| `create_at`     | datetime      | not null                  |
+| `updated_at`    | datetime      | not null                  |
+
+* indexed on `name`
+* has many `campsites`
+* `location` signifies the area/city the campground belongs to ("Yosemite" "Napa", etc)
+* `activities` is an array that can only include certain values ("biking", "boating", "fishing", etc)
+
+
+## **`campsites`**
 
 | **column name** | **data type** | **description **               |
 |-----------------|---------------|--------------------------------|
 | `id`            | bigint        | not null, primary key          |
 | `host_id`       | bigint        | not null, indexed, foreign key |
+| `campground_id` | bigint        | not null, indexed, foreign key |
 | `name`          | string        | not null                       |
 | `description`   | string        | not null                       |
 | `price`         | float         | not null                       |
-| `location`      | string        | not null                       |
 | `latitude`      | float         | not null                       |
 | `longitude`     | float         | not null                       |
 | `num_sites`     | integer       | not null                       |
@@ -61,8 +84,6 @@
 * `has_many` reviews
 * `has_many` bookings
 * `belongs_to` user
-* `location` signifies the area/city the campground belongs to ("Yosemite" "Napa", etc)
-* `activities` is an array that can only include certain values ("biking", "boating", "fishing", etc)
 * `checkin_time` and `checkout_time` are times of day users can check in/out ("after 2pm", "before 11am")
 
 
@@ -71,7 +92,7 @@
 | **column name** | **data type** | **description **               |
 |-----------------|---------------|--------------------------------|
 | `id`            | bigint        | not null primary key           |
-| `campground_id` | bigint        | not null, indexed, foreign key |
+| `campsite_id`   | bigint        | not null, indexed, foreign key |
 | `user_id`       | bigint        | not null, indexed, foreign key |
 | `num_guests`    | integer       | not null                       |
 | `price`         | float         | not null                       |
@@ -80,11 +101,11 @@
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
-* `campground_id` references campgrounds
+* `campsite_id` references campsite
 * `user_id` references users
-* index on `campground_id`
+* index on `campsite_id`
 * index on `user_id`
-* `belongs_to` campground
+* `belongs_to` campsite
 * `belongs_to` user
 
 
@@ -94,16 +115,17 @@
 |-----------------|---------------|--------------------------------|
 | `id`            | bigint        | not null, primary key          |
 | `author_id`     | bigint        | not null, indexed, foreign key |
-| `campground_id` | bigint        | not null, indexed, foreign key |
+| `campsite_id`   | bigint        | not null, indexed, foreign key |
+| `title`         | string        | not null, indexed              |
 | `body`          | text          | not null                       |
 | `recommended`   | boolean       | not null                       |
 | `created_at`    | datetime      | not null                       |
 | `updated_at`    | datetime      | not null                       |
 
 * `author_id` references users
-* `campground_id` references campgrounds
-* indexed on `user_id`
-* indexed on `campground_id`
+* `campsite_id` references campsites
+* indexed on `campsite_id`, `title`
+* indexed on [:user_id, :campsite_id], unique: true
 * `belongs_to` user
-* `belongs_to` campground
+* `belongs_to` campsite
 
