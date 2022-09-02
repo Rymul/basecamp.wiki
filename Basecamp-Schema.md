@@ -21,7 +21,7 @@
 * `has_one` hosted_campground
 
 
-**`campgrounds`**
+## **`campgrounds`**
 | **column name** | **data type** | **description**           |
 |-----------------|---------------|---------------------------|
 | `id`            | bigint        | not null, primary key     |
